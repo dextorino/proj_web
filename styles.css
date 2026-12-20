@@ -1,0 +1,169 @@
+:root {
+  --bs-primary: #e85a0b;
+  --bs-primary-rgb: 232, 90, 11;
+}
+
+body {
+  background-color: #f8f9fa;
+}
+
+.hero-banner {
+  height: 257px;
+  background-color: #e85a0b;
+  color: #fff;
+}
+
+.top-nav {
+  padding-top: 14px;
+}
+
+.brand {
+  color: #e85a0b;
+  font-size: 15px;
+}
+
+.hero-banner .brand {
+  color: #fff;
+}
+
+.main-nav .nav-link {
+  padding: 5px 10px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 11px;
+}
+
+.main-nav .nav-link:hover,
+.main-nav .nav-link.active {
+  color: #fff;
+}
+
+.main-nav .nav-link.active {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.hero-content {
+  padding-top: 56px;
+}
+
+.hero-content h1 {
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+.btn-primary {
+  --bs-btn-bg: #000;
+  --bs-btn-border-color: #000;
+  --bs-btn-hover-bg: #292929;
+  --bs-btn-hover-border-color: #292929;
+  --bs-btn-active-bg: #292929;
+  --bs-btn-active-border-color: #292929;
+}
+
+.events-section {
+  min-height: 295px;
+  border-bottom: 1px solid #e9ecef;
+  background-color: #f8f9fa;
+}
+
+#section-kicker {
+  color: #e85a0b !important;
+}
+
+#events-title {
+  font-size: 22px;
+}
+
+#search-input {
+  font-size: 11px;
+}
+
+#category-list .btn {
+  font-size: 10px;
+}
+
+#event-grid .card {
+  border-color: #dedede;
+}
+
+#event-grid .card-body {
+  padding: 11px;
+}
+
+#event-grid .badge {
+  font-size: 9px;
+}
+
+#event-grid .card-title {
+  font-size: 14px;
+}
+
+#event-grid .card-text {
+  margin-bottom: 7px;
+  font-size: 10px;
+}
+
+#event-grid .btn {
+  font-size: 10px;
+}
+
+.empty-state {
+  min-height: 110px;
+}
+
+.empty-state .card-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.event-dialog {
+  width: min(600px, calc(100% - 2rem));
+  max-height: 90vh;
+  overflow: auto;
+  border: 0;
+  border-radius: 0.5rem;
+  padding: 0;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.2);
+}
+
+.event-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.dialog-header,
+.dialog-content {
+  padding: 1.25rem;
+}
+
+.dialog-header {
+  border-bottom: 1px solid #dee2e6;
+}
+
+.weather-card {
+  background-color: #f8f9fa;
+}
+
+.weather-result.is-error {
+  color: #b02a37;
+}
+
+.site-footer {
+  min-height: 50px;
+}
+
+@media (max-width: 575.98px) {
+  .hero-banner {
+    height: 230px;
+  }
+
+  .hero-content {
+    padding-top: 45px;
+  }
+
+  .hero-content h1 {
+    font-size: 28px;
+  }
+}
